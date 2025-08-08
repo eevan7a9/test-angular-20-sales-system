@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "invoice": 1,
+    "date": "2025-08-07",
+    "product": "iPhone 15 Pro",
+    "customer": "Alice",
+    "price": 1199.99
+  },
+  {
+    "id": 2,
+    "invoice": 1,
+    "date": "2025-08-07",
+    "product": "AirPods Pro 2",
+    "customer": "Alice",
+    "price": 249.00
+  },
+  {
+    "id": 3,
+    "invoice": 2,
+    "date": "2025-08-07",
+    "product": "MacBook Air M3",
+    "customer": "Benjamin",
+    "price": 1499.00
+  },
+  {
+    "id": 4,
+    "invoice": 3,
+    "date": "2025-08-06",
+    "product": "AirPods Pro 2",
+    "customer": "Claire",
+    "price": 249.99
+  },
+  {
+    "id": 5,
+    "invoice": 4,
+    "date": "2025-08-06",
+    "product": "iPhone 15 Pro",
+    "customer": "David",
+    "price": 1199.99
+  },
+  {
+    "id": 6,
+    "invoice": 5,
+    "date": "2025-08-05",
+    "product": "iPhone 15 Pro",
+    "customer": "Emma",
+    "price": 1199.99
+  },
+  {
+    "id": 7,
+    "invoice": 5,
+    "date": "2025-08-05",
+    "product": "MacBook Air M3",
+    "customer": "Emma",
+    "price": 549.00
+  },
+  {
+    "id": 8,
+    "invoice": 7,
+    "date": "2025-08-04",
+    "product": "MacBook Air M3",
+    "customer": "Benjamin",
+    "price": 1499.00
+  },
+  {
+    "id": 9,
+    "invoice": 10,
+    "date": "2025-08-03",
+    "product": "AirPods Pro 2",
+    "customer": "Emma",
+    "price": 249.99
+  },
+  {
+    "id": 10,
+    "invoice": 11,
+    "date": "2025-07-12",
+    "product": "iPhone 15 Pro",
+    "customer": "Claire",
+    "price": 1199.99
+  },
+  {
+    "id": 11,
+    "invoice": 11,
+    "date": "2025-07-12",
+    "product": "AirPods Pro 2",
+    "customer": "Claire",
+    "price": 249.00
+  },
+  {
+    "id": 12,
+    "invoice": 12,
+    "date": "2025-08-01",
+    "product": "MacBook Air M3",
+    "customer": "Benjamin",
+    "price": 1499.00
+  },
+  {
+    "id": 13,
+    "invoice": 9,
+    "date": "2025-06-23",
+    "product": "iPhone 15 Pro",
+    "customer": "David",
+    "price": 1199.99
+  }
+]

@@ -1,0 +1,17 @@
+<div class="max-w-screen-xl mx-auto px-4">
+  <div class="py-12">
+    <app-purchases-table
+      [purchases]="purchases()"
+      [displayedColumns]="[
+        'customerName',
+        'postalCode',
+        'productName',
+        'price',
+        'discountAmount'
+      ]"
+    />
+    <div class="px-3 text-[16px] mt-4 font-light text-red-600">
+      * Click row to view purchase detail
+    </div>
+  </div>
+</div>

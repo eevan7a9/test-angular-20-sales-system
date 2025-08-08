@@ -1,0 +1,28 @@
+<div class="bg-white rounded-none! lg:min-w-[400px]">
+  <h1 class="text-[18px] font-medium p-4 lg:px-8">Sales Details</h1>
+
+  <ul
+    class="border-t border-slate-200 flex flex-col gap-4 lg:text-[16px] font-light p-4 lg:px-8 lg:pb-8 lg:pt-6"
+  >
+    <li>
+      Invoice ID: <span class="text-primary">{{ invoice()?.id }}</span>
+    </li>
+    <li>Product Name: {{ sale().product }}</li>
+    <li>Customer: {{ customer()?.name }} {{ customer()?.surname }}</li>
+    <li>
+      Product Price:
+      {{ sale().price | currency : "USD" : "symbol" : "1.2-2" : "en-US" }}
+    </li>
+    <li>Postal Code: {{ invoice()?.postalCode }}</li>
+    <li>
+      Discount Applied:
+      <span
+        [ngClass]="{
+          'text-green-600 font-black': invoice()?.postalCode === '75002'
+        }"
+      >
+        {{ invoice()?.postalCode === "75002" ? "Yes" : "No" }}
+      </span>
+    </li>
+  </ul>
+</div>

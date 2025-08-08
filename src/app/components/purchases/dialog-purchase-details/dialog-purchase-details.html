@@ -1,0 +1,26 @@
+<div class="bg-white rounded-none! lg:min-w-[400px]">
+  <h1 class="text-[18px] font-medium p-4 lg:px-8">Purchase Details</h1>
+
+  <ul
+    class="border-t border-slate-200 flex flex-col gap-4 lg:text-[16px] font-light p-4 lg:px-8 lg:pb-8 lg:pt-6"
+  >
+    <li>Customer: {{ purchase().customerName }}</li>
+    <li>Address: {{ customer()?.address }}</li>
+    <li>Postal Code: {{ customer()?.postalCode }}</li>
+    <li>
+      Price:
+      {{ purchase().price | currency : "USD" : "symbol" : "1.2-2" : "en-US" }}
+    </li>
+    <li>
+      Discount:
+      <span
+        [ngClass]="{ 'text-green-600 font-medium': purchase().discountAmount }"
+      >
+        -{{
+          purchase().discountAmount
+            | currency : "USD" : "symbol" : "1.2-2" : "en-US"
+        }}</span
+      >
+    </li>
+  </ul>
+</div>

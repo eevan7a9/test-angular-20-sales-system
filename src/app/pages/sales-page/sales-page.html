@@ -1,0 +1,9 @@
+<div class="max-w-screen-xl mx-auto px-4">
+  <div class="py-12">
+    <app-sales-table
+      [sales]="sales()"
+      [displayedColumns]="['invoice', 'date', 'product', 'customer', 'price']"
+    />
+    <div class="px-3 text-[16px] mt-4 font-light text-red-600">* Click row to view Sales detail</div>
+  </div>
+</div>

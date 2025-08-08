@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "surname": "Thompson",
+    "postalCode": "75001",
+    "address": "123 Rue Lafayette, Paris"
+  },
+  {
+    "id": 2,
+    "name": "Benjamin",
+    "surname": "Martin",
+    "postalCode": "75002",
+    "address": "56 Boulevard Saint-Michel, Paris"
+  },
+  {
+    "id": 3,
+    "name": "Claire",
+    "surname": "Durand",
+    "postalCode": "75003",
+    "address": "89 Avenue de l'Opéra, Paris"
+  },
+  {
+    "id": 4,
+    "name": "David",
+    "surname": "Lemoine",
+    "postalCode": "75004",
+    "address": "17 Rue Mouffetard, Paris"
+  },
+  {
+    "id": 5,
+    "name": "Emma",
+    "surname": "Bernard",
+    "postalCode": "75005",
+    "address": "10 Rue de Rivoli, Paris"
+  }
+]

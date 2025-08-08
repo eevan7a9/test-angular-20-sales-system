@@ -1,0 +1,22 @@
+<mat-toolbar class="mx-auto! bg-white!">
+  <button (click)="menuToggle.emit()" matIconButton>
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <span class="font-medium ml-3 text-primary">Sales Management</span>
+  <span class="example-spacer w-full"></span>
+  <button
+    matIconButton
+    class="example-icon favorite-icon"
+    aria-label="Example icon-button with heart icon"
+  >
+    <mat-icon class="text-primary!">person</mat-icon>
+  </button>
+  <button
+    matIconButton
+    class="example-icon"
+    aria-label="Example icon-button with share icon"
+  >
+    <mat-icon class="text-primary!">share</mat-icon>
+  </button>
+</mat-toolbar>

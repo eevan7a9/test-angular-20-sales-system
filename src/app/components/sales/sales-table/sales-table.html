@@ -1,0 +1,61 @@
+<mat-card class="border! pt-4! bg-white! shadow-none!">
+  <mat-card-header>
+    <h1 class="font-black text-[20px] px-4">{{ tableTitle() }}</h1>
+  </mat-card-header>
+  <mat-card-content>
+    <table mat-table [dataSource]="dataSource" class="bg-transparent!">
+      <ng-container matColumnDef="invoice">
+        <th mat-header-cell *matHeaderCellDef>invoice</th>
+        <td mat-cell *matCellDef="let element">ID{{ element.invoice }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="date">
+        <th mat-header-cell *matHeaderCellDef>date</th>
+        <td mat-cell *matCellDef="let element">
+          <div class="flex items-center gap-2 pl-2">
+            <mat-icon>calendar_today</mat-icon>
+            <span>{{ element.date | date : "MMM, dd yy" }}</span>
+          </div>
+        </td>
+      </ng-container>
+
+      <ng-container matColumnDef="product">
+        <th mat-header-cell *matHeaderCellDef>product name</th>
+        <td mat-cell *matCellDef="let element">{{ element.product }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="customer">
+        <th mat-header-cell *matHeaderCellDef>customer name</th>
+        <td mat-cell *matCellDef="let element">
+          <div class="flex items-center gap-2">
+            <mat-icon>person</mat-icon>
+            <span>{{ element.customer }}</span>
+          </div>
+        </td>
+      </ng-container>
+
+      <ng-container matColumnDef="price">
+        <th mat-header-cell *matHeaderCellDef>price</th>
+        <td mat-cell *matCellDef="let element">
+          {{ element.price | currency : "USD" : "symbol" : "1.2-2" : "en-US" }}
+        </td>
+      </ng-container>
+
+      <tr mat-header-row *matHeaderRowDef="displayedColumns()"></tr>
+      <tr
+        mat-row
+        *matRowDef="let row; columns: displayedColumns()"
+        class="hover:bg-primary/2! cursor-pointer!"
+        (click)="openSalesDetails(row)"
+      ></tr>
+    </table>
+
+    <mat-paginator
+      class="bg-white!"
+      [pageSizeOptions]="[8, 16, 30]"
+      showFirstLastButtons
+      aria-label="Select page of periodic elements"
+    >
+    </mat-paginator>
+  </mat-card-content>
+</mat-card>

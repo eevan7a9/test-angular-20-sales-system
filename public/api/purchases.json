@@ -1,0 +1,52 @@
+[
+  {
+    "id": 101,
+    "customerId": 1,
+    "customerName": "Alice Thompson",
+    "postalCode": "75001",
+    "productName": "iPhone 15 Pro",
+    "productId": 1,
+    "price": 1199.99,
+    "discountAmount": 0
+  },
+  {
+    "id": 102,
+    "customerId": 3,
+    "customerName": "Claire Durand",
+    "postalCode": "75003",
+    "productName": "AirPods Pro 2",
+    "productId": 3,
+    "price": 249.99,
+    "discountAmount": 0
+  },
+  {
+    "id": 103,
+    "customerId": 2,
+    "customerName": "Benjamin Martin",
+    "postalCode": "75002",
+    "productName": "MacBook Air M3",
+    "productId": 2,
+    "price": 1499.00,
+    "discountAmount": 299.80
+  },
+  {
+    "id": 104,
+    "customerId": 4,
+    "customerName": "David Lemoine",
+    "postalCode": "75004",
+    "productName": "Apple Watch Series 9",
+    "productId": 4,
+    "price": 399.99,
+    "discountAmount": 0
+  },
+  {
+    "id": 105,
+    "customerId": 5,
+    "customerName": "Emma Bernard",
+    "postalCode": "75005",
+    "productName": "iPad Pro 12.9",
+    "productId": 5,
+    "price": 1099.99,
+    "discountAmount": 0
+  }
+]
